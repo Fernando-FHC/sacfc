@@ -26,7 +26,7 @@ python3 main.py
 
 Na primeira execução, o sistema cria automaticamente o arquivo
 `chamados.db` (banco SQLite3) na mesma pasta, com as tabelas já
-estruturadas e alguns dados de exemplo, para facilitar a demonstração.
+estruturadas.
 
 ## Observação sobre acentuação no Windows
 
@@ -65,16 +65,6 @@ Usuários.
 As senhas nunca são salvas em texto puro: são armazenadas como hash
 (SHA-256) com um salt aleatório por usuário, usando apenas os módulos
 `hashlib` e `random` da biblioteca padrão do Python.
-
-> Por se tratar de um protótipo acadêmico, recomenda-se trocar a
-> senha da conta `admin` (no menu "Gerenciar Usuários") antes de usar
-> o sistema em qualquer cenário real.
-
-> Se você já tinha um `chamados.db` de uma versão anterior deste
-> projeto, é recomendável apagá-lo antes de rodar esta versão: o
-> formato do hash de senha mudou, então contas criadas antes não
-> conseguiriam mais fazer login. Apagando o arquivo, ele é recriado
-> do zero com as contas padrão já no novo formato.
 
 ## Estrutura dos arquivos
 
